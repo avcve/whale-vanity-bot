@@ -1,0 +1,6 @@
+web3
+python-telegram-bot[job-queue]
+python-dotenv
+aiohttp
+sqlalchemy
+aiosqlite
